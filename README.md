@@ -1,6 +1,6 @@
 - 👀 I’m interested in data science,android,ai, developer the app MNN Chat
 - 🌱 I’m building a harness for coding agents.
-- 💼 **Open to senior software engineering opportunities** in coding agents, agent runtimes, and AI developer tools. I’m especially interested in tool orchestration, context and session management, IDE and sandbox integrations, and agent evaluation.
+- 💼 **Open to opportunities** in Android, on-device AI, and AI agents, especially coding agents.
 
 ## Selected work
 
