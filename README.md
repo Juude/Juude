@@ -9,6 +9,7 @@
 - **Walle** — Co-authored the OSDI 2022 paper and worked on on-device data access and stream-triggered feature computation. [USENIX paper](https://www.usenix.org/conference/osdi22/presentation/lv)
 - **Taobao on Apple Vision Pro** — Contributed XR storefronts and tooling for 2D and 3D interactions. Taobao won the 2025 Apple Design Award for Interaction. [Apple Design Awards](https://developer.apple.com/design/awards/2025/#interaction)
 - **Awesome Android Performance** — Curated articles, videos, and tools for Android performance engineering. [Repository](https://github.com/Juude/awesome-android-performance)
+- **DroidReverse** — A curated collection of tools and references for inspecting Android APKs and understanding app internals. [Repository](https://github.com/Juude/droidReverse)
 
 <!---
 Juude/Juude is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
